@@ -1,0 +1,14 @@
+{
+  "name": "flutter-mobile-design",
+  "owner": {
+    "name": "Hamel Mesfin"
+  },
+  "plugins": [
+    {
+      "name": "flutter-mobile-design",
+      "description": "Creative, production-grade mobile design for Flutter with Material 3, Cupertino, and adaptive UI",
+      "source": "./plugins/flutter-mobile-design",
+      "category": "development"
+    }
+  ]
+}
